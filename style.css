@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.menu-section {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 2px solid #333;
+}
+
+.menu-section h2 {
+  margin: 0 0 12px;
+}
+
+.menu-section nav a {
+  width: 140px;
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid #333;
+  color: #111;
+  text-decoration: none;
+  background-color: #ffd166; /* color of each menu box */
+}
+
+/* Different background color for each section */
+.block-section {
+  background-color: #d9efff;
+}
+
+.inline-section {
+  background-color: #e5f5dc;
+}
+
+.inline-block-section {
+  background-color: #ffe8d6;
+}
+
+/* Display styles */
+.block-section nav a {
+  display: block;
+}
+
+.inline-section nav a {
+  display: inline;
+}
+
+.inline-block-section nav a {
+  display: inline-block;
+}

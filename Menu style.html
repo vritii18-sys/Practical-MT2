@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web page Menu</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .menu-section {
+      width: 100%;
+      margin-bottom: 20px;
+      padding: 16px;
+      border: 2px solid black;
+    }
+
+    .menu-section h2 {
+      margin: 0 0 12px;
+    }
+
+    .menu-section nav a {
+      width: 140px;
+      margin: 5px;
+      padding: 10px;
+      border: 1px solid black;
+      color: black;
+      text-decoration: none;
+      background-color: lightpink;
+    }
+
+    /* Different section background colors */
+    .block-section {
+      background-color: lightblue;
+    }
+
+    .inline-section {
+      background-color: whitesmoke;
+    }
+
+    .inline-block-section {
+      background-color: lightgreen;
+    }
+
+    
+    .block-section nav a {
+      display: block;
+    }
+
+    .inline-section nav a {
+      display: inline;
+    }
+
+    .inline-block-section nav a {
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="menu-section block-section">
+    <h2>Display: Block</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+  <section class="menu-section inline-section">
+    <h2>Display: Inline</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+  <section class="menu-section inline-block-section">
+    <h2>Display: Inline-Block</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </section>
+
+</body>
+</html>
+
+
+</body>
+</html>
